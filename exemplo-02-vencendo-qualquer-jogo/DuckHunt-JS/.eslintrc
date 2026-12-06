@@ -1,0 +1,15 @@
+{
+  "extends": [
+    "./eslint/eslint-defaults.json",
+    "./eslint/eslint-babel.json"
+  ],
+  "env": {
+    "browser": true,
+    "worker": true,
+    "es2021": true
+  },
+  "parserOptions": {
+    "ecmaVersion": 2022,
+    "sourceType": "script"
+  }
+}

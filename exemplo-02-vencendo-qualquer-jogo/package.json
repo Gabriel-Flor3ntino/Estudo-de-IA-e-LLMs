@@ -1,0 +1,5 @@
+{
+  "devDependencies": {
+    "webpack-dev-server": "^6.1.0"
+  }
+}
